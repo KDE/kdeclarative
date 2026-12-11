@@ -18,7 +18,6 @@ target_link_libraries(kquickcontrolsaddonsplugin PRIVATE
     Qt6::Quick
     Qt6::Qml
     Qt6::Gui
-    KF6::ConfigCore
 )
 
 ecm_finalize_qml_module(kquickcontrolsaddonsplugin)
