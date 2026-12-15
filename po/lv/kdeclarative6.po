@@ -9,13 +9,14 @@
 # Viesturs Zariņš <viesturs.zarins@mii.lu.lv>, 2009.
 # Einars Sprugis <einars8@gmail.com>, 2009.
 # SPDX-FileCopyrightText: 2024 Toms Trasūns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: kdelibs4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-05-07 00:40+0000\n"
-"PO-Revision-Date: 2024-10-08 16:54+0300\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-13 10:31+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -81,7 +82,7 @@ msgstr "Atcelt taustiņu secības ierakstīšanu"
 #: qmlcontrols/kquickcontrols/private/keysequencevalidator.cpp:121
 #, kde-format
 msgid "Reserved Shortcut"
-msgstr "Rezervērta saīsne"
+msgstr "Rezervēta saīsne"
 
 #: qmlcontrols/kquickcontrols/private/keysequencevalidator.cpp:123
 #, kde-format
@@ -108,7 +109,7 @@ msgstr "Taustiņu kombināciju „%1“ ēno šīs globālās darbības:\n"
 #: qmlcontrols/kquickcontrols/private/keysequencevalidator.cpp:156
 #, kde-format
 msgid "Action '%1' in context '%2'\n"
-msgstr "„%1“ darbība „%2“ kontekstā \n"
+msgstr "Darbība „%1“ kontekstā „%2“\n"
 
 #: qmlcontrols/kquickcontrols/private/keysequencevalidator.cpp:154
 #, kde-format
@@ -158,7 +159,7 @@ msgid ""
 "Do you really want to use it as a global shortcut as well?"
 msgstr ""
 "Taustiņu kombinācija „%1“ jau ir piešķirta standarta darbībai „%2“, ko lieto "
-"daudzas programmas.\n"
+"dažas programmas.\n"
 "Vai tiešām vēlaties to izmantot arī kā globālo saīsni?"
 
 #~ msgid "Reassign"
