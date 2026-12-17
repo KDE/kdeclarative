@@ -7,7 +7,6 @@
 
 #include "mouseeventlistener.h"
 
-#include <QDebug>
 #include <QEvent>
 #include <QGuiApplication>
 #include <QMouseEvent>

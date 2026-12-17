@@ -9,11 +9,9 @@
 
 #include <QJsonArray>
 #include <QObject>
-#include <QString>
 #include <qqmlregistration.h>
 
 class QMimeData;
-class QObject;
 /*!
  * \qmltype MimeDataWrapper
  * \inqmlmodule org.kde.draganddrop

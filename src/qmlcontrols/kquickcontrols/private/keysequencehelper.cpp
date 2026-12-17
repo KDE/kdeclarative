@@ -10,24 +10,13 @@
 
 #include "keysequencehelper.h"
 
-#include <QDebug>
-#include <QHash>
-#include <QPointer>
+#include <QIcon>
 #include <QQmlEngine>
 #include <QQuickRenderControl>
 #include <QQuickWindow>
 
-#include <KLocalizedString>
-#include <KStandardShortcut>
-
 #ifndef Q_OS_ANDROID
 #include <KMessageDialog>
-#endif
-
-#include <config-kdeclarative.h>
-#if HAVE_KGLOBALACCEL
-#include <KGlobalAccel>
-#include <KGlobalShortcutInfo>
 #endif
 
 class KeySequenceHelperPrivate

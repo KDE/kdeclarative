@@ -8,9 +8,11 @@
 #ifndef DECLARATIVEDRAGDROPEVENT_H
 #define DECLARATIVEDRAGDROPEVENT_H
 
-#include "DeclarativeDropArea.h"
 #include "DeclarativeMimeData.h"
+#include <QDropEvent>
 #include <QObject>
+
+class DeclarativeDropArea;
 
 /*!
  * \qmltype DragDropEvent
