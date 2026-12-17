@@ -11,12 +11,13 @@
 #include <KKeySequenceRecorder>
 
 #include <QKeySequence>
-#include <QQuickItem>
+#include <qqmlregistration.h>
 
 #include "enums.h"
 
 class KeySequenceHelperPrivate;
 class QQuickWindow;
+class QWindow;
 
 class KeySequenceHelper : public KKeySequenceRecorder
 {

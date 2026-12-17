@@ -11,7 +11,7 @@
 
 #include <QKeySequence>
 #include <QObject>
-#include <QQuickItem>
+#include <qqmlregistration.h>
 
 #include "enums.h"
 

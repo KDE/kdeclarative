@@ -7,6 +7,7 @@
 */
 
 #include "DeclarativeDragDropEvent.h"
+#include "DeclarativeDropArea.h"
 
 DeclarativeDragDropEvent::DeclarativeDragDropEvent(QDropEvent *e, DeclarativeDropArea *parent)
     : QObject(parent)

@@ -17,8 +17,6 @@
 #include <QQuickWindow>
 #include <QStyleHints>
 
-#include <QDebug>
-
 /*!
     A DragArea is used to make an item draggable.
 */

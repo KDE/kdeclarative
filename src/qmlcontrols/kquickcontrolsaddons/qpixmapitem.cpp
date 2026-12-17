@@ -7,6 +7,8 @@
 
 #include "qpixmapitem.h"
 
+#include <cmath>
+
 #include <QPainter>
 #include <QQuickWindow>
 
