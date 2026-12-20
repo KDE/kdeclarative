@@ -145,15 +145,15 @@ KeySequenceValidator::ValidationResult KeySequenceValidator::validateGlobalShort
         QString title = i18n("Global Shortcut Shadowing");
         QString message;
         if (!shadowed.isEmpty()) {
-            message += i18n("The '%1' key combination is shadowed by following global actions:\n").arg(keySequence.toString());
+            message += i18n("The '%1' key combination is shadowed by following global actions:\n", keySequence.toString());
             for (const KGlobalShortcutInfo &info : std::as_const(shadowed)) {
-                message += i18n("Action '%1' in context '%2'\n").arg(info.friendlyName(), info.contextFriendlyName());
+                message += i18n("Action '%1' in context '%2'\n", info.friendlyName(), info.contextFriendlyName());
             }
         }
         if (!shadow.isEmpty()) {
-            message += i18n("The '%1' key combination shadows following global actions:\n").arg(keySequence.toString());
+            message += i18n("The '%1' key combination shadows following global actions:\n", keySequence.toString());
             for (const KGlobalShortcutInfo &info : std::as_const(shadow)) {
-                message += i18n("Action '%1' in context '%2'\n").arg(info.friendlyName(), info.contextFriendlyName());
+                message += i18n("Action '%1' in context '%2'\n", info.friendlyName(), info.contextFriendlyName());
             }
         }
 
