@@ -15,7 +15,7 @@ msgstr ""
 "Project-Id-Version: kdelibs4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-05-07 00:40+0000\n"
-"PO-Revision-Date: 2026-12-13 10:31+0200\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
@@ -24,8 +24,8 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
 "2);\n"
-"X-Launchpad-Export-Date: 2007-11-22 17:44+0000\n"
 "X-Generator: Lokalize 24.08.0\n"
+"X-Launchpad-Export-Date: 2007-11-22 17:44+0000\n"
 
 #: qmlcontrols/kquickcontrols/ColorButton.qml:67
 #, kde-format
@@ -37,7 +37,7 @@ msgstr "Krāsas poga"
 #, kde-format
 msgctxt "@info:whatsthis for a button of current color code %1"
 msgid "Current color is %1. This button will open a color chooser dialog."
-msgstr "Pašreizējā krāsa ir %1. Šī poga atvērs krāsas izvēles lodziņu."
+msgstr "Pašreizējā krāsa ir %1. Šī poga atvērs krāsas izvēles dialoglodziņu."
 
 #: qmlcontrols/kquickcontrols/ColorButton.qml:70
 #, kde-format
@@ -149,7 +149,7 @@ msgstr "Vai vēlaties to piešķirt no jauna?"
 #: qmlcontrols/kquickcontrols/private/keysequencevalidator.cpp:195
 #, kde-format
 msgid "Conflict with Standard Application Shortcut"
-msgstr "Konflikts ar standarta programmu saīsni"
+msgstr "Konflikts ar standarta lietotņu saīsni"
 
 #: qmlcontrols/kquickcontrols/private/keysequencevalidator.cpp:197
 #, kde-format
@@ -159,14 +159,13 @@ msgid ""
 "Do you really want to use it as a global shortcut as well?"
 msgstr ""
 "Taustiņu kombinācija „%1“ jau ir piešķirta standarta darbībai „%2“, ko lieto "
-"dažas programmas.\n"
+"dažas lietotnes.\n"
 "Vai tiešām vēlaties to izmantot arī kā globālo saīsni?"
 
 #~ msgid "Reassign"
 #~ msgstr "Piešķirt"
 
 #, fuzzy
-#~| msgid "Not found"
 #~ msgid "No items found"
 #~ msgstr "Nav atrasts"
 
@@ -179,12 +178,10 @@ msgstr ""
 #~ msgstr "viesturs.zarins@mi.lu.lv, maris.kde@gmail.com"
 
 #, fuzzy
-#~| msgid "Invalid item."
 #~ msgid "Invalid KPackage '%1'"
 #~ msgstr "Nederīgs vienums."
 
 #, fuzzy
-#~| msgid "defines the application font"
 #~ msgid "The unique name of the application (mandatory)"
 #~ msgstr "definē programmas fontu"
 
@@ -195,8 +192,6 @@ msgstr ""
 #~ msgstr "Neatbalstīts taustiņš"
 
 #, fuzzy
-#~| msgctxt "No shortcut defined"
-#~| msgid "None"
 #~ msgid "None"
 #~ msgstr "Nav"
 
@@ -219,14 +214,10 @@ msgstr ""
 #~ msgstr "Dzēst"
 
 #, fuzzy
-#~| msgctxt "@action"
-#~| msgid "Clear"
 #~ msgid "Clear"
 #~ msgstr "Tīrīt"
 
 #, fuzzy
-#~| msgctxt "@action"
-#~| msgid "Select All"
 #~ msgid "Select All"
 #~ msgstr "Iezīmēt visu"
 
@@ -282,7 +273,6 @@ msgstr ""
 #~ "Lūdzu, instalējiet KDEPIM/Kontact pakotni."
 
 #, fuzzy
-#~| msgid "Test"
 #~ msgid "TETest"
 #~ msgstr "Pārbaudīt"
 
@@ -985,7 +975,6 @@ msgstr ""
 #~ msgstr "Nepietiekamas atļaujas mērķa mapē."
 
 #, fuzzy
-#~| msgid "Unable to open temporary file."
 #~ msgid "Unable to open temporary file. Error was: %1."
 #~ msgstr "Nevar atvērt pagaidu failu."
 
@@ -2690,8 +2679,6 @@ msgstr ""
 #~ msgstr "Nodrošinātais serviss nav derīgs"
 
 #, fuzzy
-#~| msgid ""
-#~| "The service '%1' provides no library or the Library key is missing in "
 #~ msgid "The service '%1' provides no library or the Library key is missing"
 #~ msgstr ""
 #~ "Serviss '%1' nenodrošina bibliotēku, vai arī nav norādīta Library atslēga "
@@ -2802,9 +2789,6 @@ msgstr ""
 #~ msgstr "Rādīt st&āvokļjoslu"
 
 #, fuzzy
-#~| msgid ""
-#~| "Show Statusbar<br /><br />Shows the statusbar, which is the bar at the "
-#~| "bottom of the window used for status information."
 #~ msgid ""
 #~ "Show Statusbar<p>Shows the statusbar, which is the bar at the bottom of "
 #~ "the window used for status information.</p>"
@@ -2816,8 +2800,6 @@ msgstr ""
 #~ msgstr "&Jauns"
 
 #, fuzzy
-#~| msgctxt "@label"
-#~| msgid "Create new tag:"
 #~ msgid "Create new document"
 #~ msgstr "Izveidot jaunu birku:"
 
@@ -2831,7 +2813,6 @@ msgstr ""
 #~ msgstr "&Saglabāt"
 
 #, fuzzy
-#~| msgid "Close Document"
 #~ msgid "Save document"
 #~ msgstr "Aizvērt dokumentu"
 
@@ -2845,7 +2826,6 @@ msgstr ""
 #~ msgstr "&Aizvērt"
 
 #, fuzzy
-#~| msgid "Close Document"
 #~ msgid "Close document"
 #~ msgstr "Aizvērt dokumentu"
 
@@ -2853,8 +2833,6 @@ msgstr ""
 #~ msgstr "&Drukāt..."
 
 #, fuzzy
-#~| msgctxt "keyboard-key-name"
-#~| msgid "PrintScreen"
 #~ msgid "Print document"
 #~ msgstr "PrintScreen"
 
@@ -2874,10 +2852,6 @@ msgstr ""
 #~ msgstr "Atkā&rtot"
 
 #, fuzzy
-#~| msgctxt ""
-#~| "A link to make a donation for a Get Hot New Stuff item (opens a web "
-#~| "browser)"
-#~| msgid "Make a donation"
 #~ msgid "Redo last undone action"
 #~ msgstr "Ziedot"
 
@@ -2891,7 +2865,6 @@ msgstr ""
 #~ msgstr "&Ielīmēt"
 
 #, fuzzy
-#~| msgid "Upload content"
 #~ msgid "Paste clipboard content"
 #~ msgstr "Augšupielādēt saturu"
 
@@ -2938,7 +2911,6 @@ msgstr ""
 #~ msgstr "&Mērogs..."
 
 #, fuzzy
-#~| msgid "Select a week"
 #~ msgid "Select zoom level"
 #~ msgstr "Izvēlēties nedēļu"
 
@@ -2946,7 +2918,6 @@ msgstr ""
 #~ msgstr "Pā&rzīmēt"
 
 #, fuzzy
-#~| msgid "&Redisplay"
 #~ msgid "Redisplay document"
 #~ msgstr "Pā&rzīmēt"
 
@@ -2957,7 +2928,6 @@ msgstr ""
 #~ msgstr "&Iepriekšējā lapa"
 
 #, fuzzy
-#~| msgid "&Previous Page"
 #~ msgid "Go to previous page"
 #~ msgstr "&Iepriekšējā lapa"
 
@@ -2965,8 +2935,6 @@ msgstr ""
 #~ msgstr "&Nākamā lapa"
 
 #, fuzzy
-#~| msgctxt "@action"
-#~| msgid "Go to Line"
 #~ msgid "Go to next page"
 #~ msgstr "Iet uz rindu"
 
@@ -2983,8 +2951,6 @@ msgstr ""
 #~ msgstr "&Pirmā lapa"
 
 #, fuzzy
-#~| msgctxt "@action"
-#~| msgid "Go to Line"
 #~ msgid "Go to first page"
 #~ msgstr "Iet uz rindu"
 
@@ -2992,23 +2958,18 @@ msgstr ""
 #~ msgstr "&Pēdējā lapa"
 
 #, fuzzy
-#~| msgid "&Go to Page..."
 #~ msgid "Go to last page"
 #~ msgstr "&Iet uz lapu..."
 
 #, fuzzy
-#~| msgid "&Back in the Document"
 #~ msgid "Go back in document"
 #~ msgstr "&Atpakaļ dokumentā"
 
 #, fuzzy
-#~| msgctxt "go forward"
-#~| msgid "&Forward"
 #~ msgid "&Forward"
 #~ msgstr "Uz &priekšu"
 
 #, fuzzy
-#~| msgid "&Forward in the Document"
 #~ msgid "Go forward in document"
 #~ msgstr "Uz &priekšu dokumentā"
 
@@ -3022,12 +2983,10 @@ msgstr ""
 #~ msgstr "&Pareizrakstība..."
 
 #, fuzzy
-#~| msgid "Check Spelling"
 #~ msgid "Check spelling in document"
 #~ msgstr "Pārbaudīt pareizrakstību"
 
 #, fuzzy
-#~| msgid "Show &Menubar"
 #~ msgid "Show or hide menubar"
 #~ msgstr "Rādīt &izvēlnes joslu"
 
@@ -3035,14 +2994,10 @@ msgstr ""
 #~ msgstr "Rādīt &rīkjoslu"
 
 #, fuzzy
-#~| msgctxt "@action"
-#~| msgid "Show Toolbar"
 #~ msgid "Show or hide toolbar"
 #~ msgstr "Rādīt rīkjoslu"
 
 #, fuzzy
-#~| msgctxt "@action"
-#~| msgid "Show Statusbar"
 #~ msgid "Show or hide statusbar"
 #~ msgstr "Rādīt stāvokļjoslu"
 
@@ -3086,31 +3041,26 @@ msgstr ""
 #~ msgstr "Par &KDE"
 
 #, fuzzy
-#~| msgid "Exit F&ull Screen Mode"
 #~ msgctxt "@action:inmenu"
 #~ msgid "Exit F&ull Screen Mode"
 #~ msgstr "Iziet no pilnekrāna &režīma"
 
 #, fuzzy
-#~| msgid "Exit Full Screen"
 #~ msgctxt "@action:intoolbar"
 #~ msgid "Exit Full Screen"
 #~ msgstr "Iziet no pilnekrāna režīma"
 
 #, fuzzy
-#~| msgid "Exit F&ull Screen Mode"
 #~ msgctxt "@info:tooltip"
 #~ msgid "Exit full screen mode"
 #~ msgstr "Iziet no pilnekrāna &režīma"
 
 #, fuzzy
-#~| msgid "F&ull Screen Mode"
 #~ msgctxt "@action:inmenu"
 #~ msgid "F&ull Screen Mode"
 #~ msgstr "Pilnekrāna &režīms"
 
 #, fuzzy
-#~| msgid "Full Screen"
 #~ msgctxt "@action:intoolbar"
 #~ msgid "Full Screen"
 #~ msgstr "Pilnekrāna režīms"
@@ -3290,8 +3240,6 @@ msgstr ""
 #~ "%1"
 
 #, fuzzy
-#~| msgctxt "@application/plain"
-#~| msgid "%1"
 #~ msgctxt "@item Contributor name in about dialog."
 #~ msgid "%1"
 #~ msgstr "%1"
@@ -3323,18 +3271,6 @@ msgstr ""
 #~ "versija %1</b></html>"
 
 #, fuzzy
-#~| msgid ""
-#~| "<html><b>KDE</b> is a world-wide network of software engineers, artists, "
-#~| "writers, translators and facilitators who are committed to <a href="
-#~| "\"http://www.gnu.org/philosophy/free-sw.html\">Free Software</a> "
-#~| "development. This community has created hundreds of Free Software "
-#~| "applications as part of the KDE Development Platform and KDE Software "
-#~| "Distribution.<br /><br />KDE is a cooperative enterprise in which no "
-#~| "single entity controls the efforts or products of KDE to the exclusion "
-#~| "of others. Everyone is welcome to join and contribute to KDE, including "
-#~| "you.<br /><br />Visit <a href=\"http://www.kde.org/\">http://www.kde."
-#~| "org</a> for more information about the KDE community and the software we "
-#~| "produce.</html>"
 #~ msgid ""
 #~ "<html><b>KDE</b> is a world-wide network of software engineers, artists, "
 #~ "writers, translators and facilitators who are committed to <a href="
@@ -3358,15 +3294,6 @@ msgstr ""
 #~ "kopienu un mūsu izveidoto programmatūru.</html>"
 
 #, fuzzy
-#~| msgid ""
-#~| "<html>Software can always be improved, and the KDE team is ready to do "
-#~| "so. However, you - the user - must tell us when something does not work "
-#~| "as expected or could be done better.<br /><br />KDE has a bug tracking "
-#~| "system. Visit <a href=\"http://bugs.kde.org/\">http://bugs.kde.org</a> "
-#~| "or use the \"Report Bug...\" dialog from the \"Help\" menu to report "
-#~| "bugs.<br /><br />If you have a suggestion for improvement then you are "
-#~| "welcome to use the bug tracking system to register your wish. Make sure "
-#~| "you use the severity called \"Wishlist\".</html>"
 #~ msgid ""
 #~ "<html>Software can always be improved, and the KDE team is ready to do "
 #~ "so. However, you - the user - must tell us when something does not work "
@@ -3388,16 +3315,6 @@ msgstr ""
 #~ "\"Vēlme\".</html>"
 
 #, fuzzy
-#~| msgid ""
-#~| "<html>You do not have to be a software developer to be a member of the "
-#~| "KDE team. You can join the national teams that translate program "
-#~| "interfaces. You can provide graphics, themes, sounds, and improved "
-#~| "documentation. You decide!<br /><br />Visit <a href=\"http://www.kde.org/"
-#~| "jobs/\">http://www.kde.org/jobs/</a> for information on some projects in "
-#~| "which you can participate.<br /><br />If you need more information or "
-#~| "documentation, then a visit to <a href=\"http://techbase.kde.org/"
-#~| "\">http://techbase.kde.org</a> will provide you with what you need.</"
-#~| "html>"
 #~ msgid ""
 #~ "<html>You do not have to be a software developer to be a member of the "
 #~ "KDE team. You can join the national teams that translate program "
@@ -3418,19 +3335,6 @@ msgstr ""
 #~ "html>"
 
 #, fuzzy
-#~| msgid ""
-#~| "<html>KDE is available free of charge, but costs are incurred and assets "
-#~| "formed in its creation.<br /><br />Thus, the KDE community formed KDE e."
-#~| "V., a non-profit organization legally founded in Tuebingen, Germany. KDE "
-#~| "e.V. represents the KDE community in legal and financial matters. See <a "
-#~| "href=\"http://www.kde-ev.org/\">http://www.kde-ev.org</a> for "
-#~| "information on KDE e.V.<br /><br />KDE benefits from financial support. "
-#~| "Most of the funds raised are used to reimburse members and others for "
-#~| "expenses they incur when contributing to KDE. You are encouraged to "
-#~| "support KDE through a financial donation, using one of the ways "
-#~| "described at <a href=\"http://www.kde.org/support/\">http://www.kde.org/"
-#~| "support/</a>.<br /><br />Thank you very much in advance for your support."
-#~| "</html>"
 #~ msgid ""
 #~ "<html>KDE software is and will always be available free of charge, "
 #~ "however creating it is not free.<br /><br />To support development the "
@@ -3993,7 +3897,6 @@ msgstr ""
 #~ msgstr "Norādiet lietotājvārdu un paroli."
 
 #, fuzzy
-#~| msgid "&Keep password"
 #~ msgid "Use this password:"
 #~ msgstr "&Saglabāt paroli"
 
@@ -5672,8 +5575,6 @@ msgstr ""
 #~ msgstr "Sudāniešu"
 
 #, fuzzy
-#~| msgctxt "KCharselect unicode block name"
-#~| msgid "Katakana"
 #~ msgctxt "KCharselect unicode block name"
 #~ msgid "Batak"
 #~ msgstr "Katakana"
@@ -5927,8 +5828,6 @@ msgstr ""
 #~ msgstr "Javiešu"
 
 #, fuzzy
-#~| msgctxt "KCharselect unicode block name"
-#~| msgid "Ethiopic Extended"
 #~ msgctxt "KCharselect unicode block name"
 #~ msgid "Ethiopic Extended-A"
 #~ msgstr "Etiopiešu paplašinātais"
@@ -6637,7 +6536,6 @@ msgstr ""
 #~ msgstr "Rīkjoslas iestatījumi"
 
 #, fuzzy
-#~| msgid "Orientation"
 #~ msgctxt "Toolbar orientation"
 #~ msgid "Orientation"
 #~ msgstr "Novietojums"
@@ -7948,7 +7846,6 @@ msgstr ""
 #~ "%2"
 
 #, fuzzy
-#~| msgid "KDEInit could not launch '%1'."
 #~ msgid "KDEInit could not launch '%1'"
 #~ msgstr "KDEInit nevar palaist '%1'."
 
@@ -8567,11 +8464,6 @@ msgstr ""
 #~ msgstr "Lūdzu, ievadiet datus par sevi."
 
 #, fuzzy
-#~| msgctxt ""
-#~| "the price of a download item, parameter 1 is the currency, 2 is the price"
-#~| msgid ""
-#~| "This items costs %1 %2.\n"
-#~| "Do you want to buy it?"
 #~ msgctxt ""
 #~ "the price of a download item, parameter 1 is the currency, 2 is the price"
 #~ msgid ""
@@ -8670,7 +8562,6 @@ msgstr ""
 #~ msgstr "Pārrakstīt esošu failu?"
 
 #, fuzzy
-#~| msgid "Download File:"
 #~ msgid "Download File"
 #~ msgstr "Lejupielādēt failu:"
 
@@ -9875,21 +9766,17 @@ msgstr ""
 #~ msgstr "Kas &tas ir"
 
 #, fuzzy
-#~| msgid "&OK"
 #~ msgid "OK"
 #~ msgstr "&Labi"
 
 #, fuzzy
-#~| msgid "Cannot open %1 for reading"
 #~ msgid "Cannot open session"
 #~ msgstr "Neizdevās atvērt %1 lasīšanai"
 
 #, fuzzy
-#~| msgid "Cannot seek past eof"
 #~ msgid "Cannot create prompt job!"
 #~ msgstr "Nevar meklēt aiz eof"
 
 #, fuzzy
-#~| msgid "Communication error"
 #~ msgid "Backend communication error"
 #~ msgstr "Sakaru kļūda"
