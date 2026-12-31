@@ -21,3 +21,4 @@ Options:
  run-qmllint: true
  enable-lsan: True
  run-installed-library-check-on: ['@all']
+ enable-ubsan: True
