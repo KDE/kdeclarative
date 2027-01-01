@@ -40,7 +40,7 @@ public:
     QString location; // Physical location of the event
     QString uid; // An internal event id, useful mostly just for the eventModified/Removed signals
     QString eventColor; // Optional color of the event in the HTML hex format, eg. #AARRGGBB or #RRGGBB
-    EventType type; // Type of the event
+    EventType type = EventType::Holiday; // Type of the event
     bool isAllDay; // True if the event takes all day, then it won't be displayed with any time
     bool isMinor; // A minor holiday that will not create a colored entry in the calendar
 };
