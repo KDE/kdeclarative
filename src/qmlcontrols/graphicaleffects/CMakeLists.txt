@@ -5,6 +5,8 @@ ecm_add_qml_module(graphicaleffects URI org.kde.graphicaleffects
     QML_FILES
         Lanczos.qml
         BadgeEffect.qml
+        Blur.qml
+        BlurHelper.qml
     GENERATE_PLUGIN_SOURCE
 )
 
@@ -20,6 +22,10 @@ qt_add_shaders(graphicaleffects "graphicaleffects_shaders"
        "badge.frag"
        "preserveaspect.vert"
        "lanczos2sharp.frag"
+       "blur.frag"
+       "blur.vert"
+       "bluritems.frag"
+       "bluritems.vert"
 )
 
 ecm_finalize_qml_module(graphicaleffects)
